@@ -6,7 +6,7 @@ A personal portfolio showcasing my projects, experiments, and learning journey a
 
 Once GitHub Pages is enabled, the site will be available at:
 
-**https://ajilao.github.io/github-portfolio/**
+**[https://ajilao.github.io/github-portfolio/](https://ajilao.github.io/GitHub-Portfolio/)**
 
 ## Built with
 
